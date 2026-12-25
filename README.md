@@ -9,7 +9,7 @@ your desk, before a motor turns.
 If you tell an arm to turn 400 degrees, most languages will happily do it. To
 them it's just a number. Dyno knows it's an angle, knows how far your arm can
 go, and refuses to build the program.
-
+😭😭😭
 ```
 type Elbow = -90deg..=90deg
 
